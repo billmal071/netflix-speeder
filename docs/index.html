@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netflix Speeder: free playback speed control for Netflix</title>
+  <meta name="description" content="Free, open-source Chrome extension to pick any Netflix playback speed from 0.25x to 5x. No tracking.">
+  <link rel="icon" href="icon128.png">
+  <style>
+    :root { --red: #e50914; --bg: #141414; --card: #1f1f1f; --text: #f2f2f2; --muted: #a8a8a8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+    a { color: #fff; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 64px 0 32px; text-align: center; }
+    header img { width: 88px; height: 88px; }
+    h1 { margin: 16px 0 8px; font-size: 40px; line-height: 1.15; }
+    .lead { color: var(--muted); font-size: 19px; margin: 0 auto 28px; max-width: 560px; }
+    .btn { display: inline-block; padding: 12px 24px; border-radius: 6px; background: var(--red); color: #fff; font-weight: 700; text-decoration: none; margin: 4px; }
+    .btn.alt { background: #333; }
+    .demo { margin: 36px auto 0; max-width: 560px; aspect-ratio: 16/9; background: linear-gradient(135deg,#0b0b0b,#262626); border-radius: 10px; position: relative; border: 1px solid #333; }
+    .demo .pill { position: absolute; top: 14px; right: 14px; padding: 7px 12px; border-radius: 6px; background: rgba(0,0,0,.75); border: 1px solid rgba(255,255,255,.35); font-weight: 600; font-size: 15px; }
+    .demo .menu { position: absolute; top: 52px; right: 14px; background: rgba(0,0,0,.85); border: 1px solid rgba(255,255,255,.35); border-radius: 6px; overflow: hidden; font-weight: 600; font-size: 14px; text-align: center; }
+    .demo .menu div { padding: 5px 22px; }
+    .demo .menu .on { background: var(--red); font-weight: 800; }
+    section { padding: 28px 0; }
+    h2 { font-size: 24px; margin: 0 0 12px; }
+    ul { padding-left: 20px; } li { margin: 6px 0; }
+    ol li { margin: 10px 0; }
+    code, kbd { background: #2a2a2a; border-radius: 4px; padding: 1px 7px; font-size: .92em; }
+    .card { background: var(--card); border-radius: 10px; padding: 20px 24px; }
+    footer { border-top: 1px solid #2a2a2a; margin-top: 24px; padding: 28px 0 56px; color: var(--muted); font-size: 14px; text-align: center; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <img src="icon128.png" alt="Netflix Speeder icon">
+    <h1>Netflix Speeder</h1>
+    <p class="lead">Pick your Netflix playback speed, from 0.25x to 5x. Free, open source, no tracking.</p>
+    <a class="btn" href="https://github.com/billmal071/netflix-speeder/releases/latest/download/netflix-speeder.zip">Download (.zip)</a>
+    <a class="btn alt" href="https://github.com/billmal071/netflix-speeder">View on GitHub</a>
+
+    <div class="demo" aria-hidden="true">
+      <div class="pill">1.5x &#9662;</div>
+      <div class="menu">
+        <div>1.25x</div><div class="on">1.5x</div><div>1.75x</div><div>2x</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>What you get</h2>
+      <ul>
+        <li><b>16 speeds:</b> 0.25, 0.5, 0.75, 1, 1.1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3, 3.5, 4 and 5.</li>
+        <li><b>Always know the speed:</b> a button on the video shows it and opens the speed menu.</li>
+        <li><b>Toolbar popup</b> with the same speeds.</li>
+        <li><b>Keyboard:</b> <kbd>D</kbd> faster, <kbd>S</kbd> slower, <kbd>R</kbd> reset to 1x.</li>
+        <li><b>It sticks:</b> Netflix can't reset your speed on a new episode or after a seek.</li>
+        <li><b>Private:</b> collects nothing, sends nothing, stores only your chosen speed locally.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Install (about a minute)</h2>
+      <ol>
+        <li>Download <a href="https://github.com/billmal071/netflix-speeder/releases/latest/download/netflix-speeder.zip">netflix-speeder.zip</a> and unzip it.</li>
+        <li>Open <code>chrome://extensions</code> and turn on <b>Developer mode</b> (top right).</li>
+        <li>Click <b>Load unpacked</b> and choose the unzipped folder.</li>
+        <li>Open Netflix, start a video and move your mouse. The speed button appears at the top right.</li>
+      </ol>
+      <p style="color:var(--muted);margin-bottom:0">Needs Chrome 111 or newer. Edge and Brave work the same way. After updating the extension, reload your Netflix tab.</p>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <ul>
+        <li>Above about 3x, Netflix can stall because it can't buffer fast enough.</li>
+        <li>If playback misbehaves, set 1x and try disabling other Netflix extensions, such as watch-party tools.</li>
+        <li>Something broken? <a href="https://github.com/billmal071/netflix-speeder/issues/new/choose">Open an issue</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      MIT licensed &middot; <a href="https://github.com/billmal071/netflix-speeder/blob/main/PRIVACY.md">Privacy</a> &middot; <a href="https://github.com/billmal071/netflix-speeder">Source</a><br>
+      Not affiliated with, endorsed by, or sponsored by Netflix, Inc. "Netflix" is a trademark of Netflix, Inc.
+    </div>
+  </footer>
+</body>
+</html>

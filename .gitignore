@@ -1,0 +1,9 @@
+# local agent tooling
+.agents/
+.claude/
+skills-lock.json
+
+# build output
+dist/
+
+.DS_Store

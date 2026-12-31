@@ -15,7 +15,7 @@ Manifest V3 Chrome extension, no build step. Files:
 2. Reload any open Netflix tab.
 
 ## Customize
-- **Speeds:** edit `PRESETS` in BOTH `content.js` and `popup.js`; keep them identical. 
+- **Speeds:** edit `PRESETS` in BOTH `content.js` and `popup.js`; keep them identical. The slider range is `MIN` / `MAX` / `STEP` in the same two files.
 - **Shortcuts:** the `keydown` handler at the bottom of `content.js`.
 - **Button position:** `top` / `right` in `build()` in `content.js`.
 

@@ -6,7 +6,8 @@ Free, open-source Chrome extension that lets you pick your Netflix playback spee
 
 ## Features
 - 16 speeds: 0.25, 0.5, 0.75, 1, 1.1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3, 3.5, 4, 5
-- Speed button on the video that always shows the current speed, with a menu to change it
+- Speed button on the video that always shows the current speed, with a grid of speeds
+- Slider for any custom speed from 0.25x to 5x
 - Toolbar popup with the same speeds
 - Keyboard shortcuts: **D** faster, **S** slower, **R** back to 1x
 - Remembers your speed between sessions

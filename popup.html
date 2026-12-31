@@ -10,6 +10,8 @@
     button { padding: 9px 0; border: 1px solid #444; border-radius: 6px; background: #222; color: #fff; font: 600 14px sans-serif; cursor: pointer; }
     button:hover { background: #333; }
     button.on { background: #e50914; border-color: #e50914; }
+    .custom { display: block; margin: 12px 0 0; color: #bbb; font-size: 12px; }
+    input[type=range] { width: 100%; margin: 6px 0 0; accent-color: #e50914; cursor: pointer; }
     .hint { margin: 10px 0 0; color: #888; font-size: 11px; }
   </style>
 </head>
@@ -17,6 +19,7 @@
   <h1>Netflix Speeder</h1>
   <p class="cur">Current speed: <b id="cur">1x</b></p>
   <div class="grid" id="grid"></div>
+  <label class="custom">Custom speed<input type="range" id="slider"></label>
   <p class="hint">On a video: D faster, S slower, R reset</p>
   <script src="popup.js"></script>
 </body>
